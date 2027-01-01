@@ -16,7 +16,7 @@ if [ "$NODENV_ROOT" != "${BATS_TMPDIR}/root" ]; then
   NODENV_LIBEXEC="$(npm ls @nodenv/nodenv --parseable)/libexec"
   export NODENV_LIBEXEC
 
-  PATH="$(npm bin):/usr/bin:/bin:/usr/sbin:/sbin"
+  PATH="${BATS_TEST_DIRNAME}/../node_modules/.bin:/usr/bin:/bin:/usr/sbin:/sbin"
   PATH="${BATS_TEST_DIRNAME}/../bin:$PATH"
   export PATH
 
